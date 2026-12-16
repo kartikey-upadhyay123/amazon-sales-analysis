@@ -65,15 +65,13 @@ All queries are in [`sql/amazon_sales_analysis.sql`](sql/amazon_sales_analysis.s
 
 KPI cards · revenue by country · payment method split · top sellers · top and bottom cities · delivered vs cancelled orders.
 
-File: [`dashboard/Amazon_Sales_Dashboard.xlsx`](dashboard/Amazon_Sales_Dashboard.xlsx)
-
 ---
 
 ## Dataset
 
 - 100,000 rows, 21 columns: OrderID, OrderDate, CustomerID, CustomerName, ProductID, ProductName, Category, Brand, Quantity, UnitPrice, Discount, Tax, ShippingCost, TotalAmount, PaymentMethod, OrderStatus, City, State, Country, SellerID (plus Year_Month).
 - No missing values.
-- Public practice dataset, included in full in `data/ecommerce_sales.zip` (unzip to get the CSV).
+- Public practice dataset, included in full in `data/` as two zipped CSV parts (2020–2022 and 2023–2024). Unzip both and combine them to get all 100,000 rows.
 
 ---
 
@@ -81,9 +79,8 @@ File: [`dashboard/Amazon_Sales_Dashboard.xlsx`](dashboard/Amazon_Sales_Dashboard
 
 ```
 amazon-sales-analysis/
-├── data/ecommerce_sales.zip
+├── data/ecommerce_sales_part1.zip, ecommerce_sales_part2.zip
 ├── sql/amazon_sales_analysis.sql
-├── dashboard/Amazon_Sales_Dashboard.xlsx
 └── README.md
 ```
 
