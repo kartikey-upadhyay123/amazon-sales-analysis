@@ -65,6 +65,8 @@ All queries are in [`sql/amazon_sales_analysis.sql`](sql/amazon_sales_analysis.s
 
 KPI cards · revenue by country · payment method split · top sellers · top and bottom cities · delivered vs cancelled orders.
 
+File: [`dashboard/Amazon_Sales_Dashboard.xlsx`](dashboard/Amazon_Sales_Dashboard.xlsx). The pivot tables are saved as values so the file stays small; the full data is in `data/`.
+
 ---
 
 ## Dataset
@@ -81,6 +83,7 @@ KPI cards · revenue by country · payment method split · top sellers · top an
 amazon-sales-analysis/
 ├── data/ecommerce_sales_part1.zip, ecommerce_sales_part2.zip
 ├── sql/amazon_sales_analysis.sql
+├── dashboard/Amazon_Sales_Dashboard.xlsx
 └── README.md
 ```
 
